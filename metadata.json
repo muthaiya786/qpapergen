@@ -1,0 +1,8 @@
+{
+  "name": "ExamCraft — UG Question Paper & Examination Management",
+  "description": "Centralized AI-assisted question paper generation, syllabus bank, examination pattern builder, and HOD approval workflow for undergraduate departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
